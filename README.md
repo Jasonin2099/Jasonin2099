@@ -5,7 +5,7 @@
 在日本读研，用 AI 把生活里的小麻烦做成小工具。<br>
 <sub>日本で大学院生。生活のちょっとした面倒を、AI と一緒に小さな道具にしています。</sub>
 
-[![Blog](https://img.shields.io/badge/Blog-ikxing.com-1d1d1f?style=flat-square)](https://www.ikxing.com) [![X](https://img.shields.io/badge/X-@A51844594A-1d1d1f?style=flat-square&logo=x)](https://x.com/A51844594A)
+[![Blog](https://img.shields.io/badge/Blog-ikxing.com-1d1d1f?style=flat-square)](https://www.ikxing.com) [![X](https://img.shields.io/badge/X-@ikxing_com-1d1d1f?style=flat-square&logo=x)](https://x.com/ikxing_com)
 
 </div>
 
